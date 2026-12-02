@@ -22,7 +22,7 @@
 
 // ------------------------- KONFIGURASI -------------------------------
 #define AP_SSID       "PLTA-Monitor"     // nama Wi-Fi yang dipancarkan ESP32
-#define AP_PASS       "12345678"         // password Wi-Fi ESP32
+#define AP_PASS       " "         // password Wi-Fi ESP32
 #define HOSTNAME      "plta"             // akses juga via http://plta.local
 
 #define SDA_PIN       21
